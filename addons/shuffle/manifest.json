@@ -1,0 +1,8 @@
+{
+  "id": "shuffle",
+  "name": "gluff+",
+  "description": "Добавляет перемешивание в контекстное меню плейлистов.",
+  "version": "0.2.6",
+  "apiVersion": 1,
+  "enabledByDefault": true
+}
